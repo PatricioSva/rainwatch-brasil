@@ -57,3 +57,7 @@ On Windows, activate the environment with `.venv\Scripts\activate` instead. The 
 - Validation checks required columns, timestamps and measurements; it does not reject duplicate station-timestamp pairs or establish the accuracy of measurements. Dependencies are not pinned, so future versions may behave differently.
 
 Potential future work includes studying longer time spans and additional municipalities, subject to data quality and source terms.
+
+## License
+
+The source code and project documentation are licensed under the [MIT License](LICENSE). The illustrative image in `docs/images/` and the figure in `reports/figures/` are excluded from this license. Cemaden source data is not included in this repository.
