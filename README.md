@@ -2,9 +2,13 @@
 
 A Python project for exploring rainfall observations and assessing reporting quality in data from Brazil's [Cemaden Interactive Map](https://mapainterativo.cemaden.gov.br/). The current dataset covers five stations in João Pessoa, Paraíba, in November 2025. This is a historical data analysis project, not a real-time alert or flood prediction system.
 
+![Illustrative photograph of rain on a residential street](docs/images/chuva-ilustrativa.png)
+
+*Illustrative image. The analysis below uses Cemaden observations.*
+
 ## Data and results
 
-The raw CSV contains 2,903 observations from 1–30 November 2025. It was downloaded from Cemaden and is preserved in `data/raw/data.csv`. See the [technical decisions](docs/decisions.md) for the initial inspection and station-level findings. The source allows historical data downloads through its map; verify its terms before redistributing the dataset.
+The analysis shown here uses 2,903 observations from five Cemaden stations in João Pessoa, Paraíba, from 1–30 November 2025. The original CSV is stored locally at `data/raw/data.csv` and is not distributed in this repository. See the [technical decisions](docs/decisions.md) for the initial findings.
 
 The pipeline validates the required columns, timestamps and non-negative numeric rainfall values, then produces:
 
@@ -17,7 +21,7 @@ The dataset has 123 station-days with records and 27 without, across five statio
 ![Daily reporting activity by station](reports/figures/daily_coverage.png)
 
 ## Run locally
-Download the rainfall CSV from the Cemaden Interactive Map for João Pessoa, Paraíba, November 2025. Save it as data/raw/data.csv before running the commands below. The raw and generated CSV files are kept locally and are not included in this repository.
+Download the rainfall CSV from the [Cemaden Interactive Map](https://mapainterativo.cemaden.gov.br/) for João Pessoa, Paraíba, November 2025. Save it as `data/raw/data.csv` before running the commands below. The raw and generated CSV files are kept locally and are not included in this repository.
 
 Tested with Python 3.12. From the project root:
 
